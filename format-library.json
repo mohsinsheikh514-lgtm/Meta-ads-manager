@@ -1,0 +1,273 @@
+[
+  {
+    "id": "native-screenshot",
+    "name": "Native Screenshot",
+    "description": "Ad disguised as a real phone screenshot — iMessage thread, DM conversation, or notification. Stops the scroll because it looks like organic content, not an ad.",
+    "visual_structure": "Full-screen phone UI mockup. Dark or light mode system chrome. Realistic message bubbles, timestamps, contact names. Product mention woven naturally into conversation.",
+    "copy_structure": "Conversational, casual language. No headline — the 'headline' is the most impactful message bubble. Product name dropped naturally. Social proof embedded in dialogue.",
+    "best_for": ["skeptical first-time buyer", "social-proof-driven shopper", "younger digital-native audience"],
+    "compatible_angles": ["social-proof", "word-of-mouth", "authentic-recommendation", "casual-discovery"],
+    "rules": {
+      "do": ["Make it look indistinguishable from a real screenshot", "Use casual everyday language", "Include realistic UI details like timestamps and read receipts", "Let the product sell itself through the conversation"],
+      "dont": ["Add marketing headlines or CTAs inside the screenshot", "Use formal brand language in the messages", "Include obvious branding or logos in the chat", "Make the conversation feel scripted or too perfect"]
+    },
+    "examples": ["format-examples/native-screenshot-imessage.png"],
+    "prompt_guidance": "Create an ad that looks exactly like a real phone screenshot of a text message conversation. The conversation should naturally mention and recommend the product. Use realistic iMessage or messaging app UI with proper message bubbles, timestamps, and contact details. The product recommendation should feel organic and enthusiastic, not scripted."
+  },
+  {
+    "id": "ugc-product-in-hand",
+    "name": "UGC Product-in-Hand",
+    "description": "Casual, authentic-looking photo of someone holding or using the product. Mimics user-generated content style — imperfect lighting, real environments, genuine reactions.",
+    "visual_structure": "Close-up or medium shot of hands holding product. Natural, unpolished setting (kitchen counter, bathroom shelf, desk). Warm ambient lighting. Product label clearly visible.",
+    "copy_structure": "Minimal text overlay. Short testimonial-style quote or reaction. Casual font treatment. Optional small CTA badge in corner.",
+    "best_for": ["authenticity-seeking buyer", "first-time buyer", "social-media-native audience"],
+    "compatible_angles": ["authenticity", "real-results", "everyday-use", "unboxing-moment"],
+    "rules": {
+      "do": ["Make it look like a real customer took the photo", "Show the product in a natural setting", "Keep lighting natural and slightly imperfect", "Make the product label readable"],
+      "dont": ["Over-stylize or make it look like a studio shot", "Add heavy graphic overlays", "Use corporate messaging", "Make the hands or setting look artificial"]
+    },
+    "examples": ["format-examples/ugc-product-in-hand.png"],
+    "prompt_guidance": "Create an ad that looks like authentic user-generated content — a real person holding and showing off the product in a natural, everyday setting. The lighting should feel natural and slightly imperfect. The product packaging and label must be clearly visible. Minimal text overlay, letting the authentic moment speak for itself."
+  },
+  {
+    "id": "bold-billboard",
+    "name": "Bold Billboard",
+    "description": "High-impact, minimal-copy ad with massive typography and bold color blocking. Designed to stop the scroll with sheer visual force. Think outdoor billboard energy in a social feed.",
+    "visual_structure": "Large-scale typography dominating 60-70% of the frame. Bold color blocks or gradient backgrounds. Product image as secondary anchor. Strong visual hierarchy with one focal point.",
+    "copy_structure": "Ultra-short headline (2-5 words max). No body copy. Product name or CTA as the only secondary text. Typography IS the creative.",
+    "best_for": ["brand-aware shopper", "impulse buyer", "broad awareness audience"],
+    "compatible_angles": ["brand-statement", "bold-claim", "category-leadership", "emotional-trigger"],
+    "rules": {
+      "do": ["Make the headline impossibly bold and large", "Use high-contrast color combinations", "Keep copy to absolute minimum", "Let negative space work"],
+      "dont": ["Add body copy or long descriptions", "Use more than 2-3 text elements total", "Clutter with multiple product shots", "Use subtle or quiet typography"]
+    },
+    "examples": ["format-examples/bold-billboard.png"],
+    "prompt_guidance": "Create a high-impact billboard-style ad with massive, bold typography as the dominant visual element. Use strong color blocking and high contrast. The headline should be 2-5 words maximum and take up most of the frame. Product image should be present but secondary to the typography. This should feel like a premium outdoor billboard adapted for social media."
+  },
+  {
+    "id": "static-testimonial",
+    "name": "Static Testimonial",
+    "description": "Customer quote or review presented as a designed card. Combines social proof text with product imagery. Trust-building format that leverages real customer language.",
+    "visual_structure": "Quote text as primary visual element. Star rating or trust indicators. Customer name/photo attribution. Product image as supporting element. Clean card or editorial layout.",
+    "copy_structure": "Direct customer quote (1-3 sentences). Star rating display. Customer name and optional identifier. Short brand tagline or CTA below.",
+    "best_for": ["research-phase buyer", "trust-seeking shopper", "high-consideration purchase"],
+    "compatible_angles": ["social-proof", "trust-building", "real-results", "customer-voice"],
+    "rules": {
+      "do": ["Use authentic-sounding customer language", "Include star ratings or review counts", "Show product alongside the testimonial", "Include customer attribution for credibility"],
+      "dont": ["Make quotes sound corporate or scripted", "Use generic stock photo avatars", "Overwhelm the quote with product imagery", "Include multiple competing testimonials"]
+    },
+    "examples": [
+      "format-examples/static-testimonial-1.webp",
+      "format-examples/static-testimonial-2.webp",
+      "format-examples/static-testimonial-3.webp",
+      "format-examples/static-testimonial-4.webp",
+      "format-examples/static-testimonial-5.webp"
+    ],
+    "prompt_guidance": "Create a testimonial-style ad featuring a customer quote as the primary visual element. Include star ratings and customer attribution. The product should be visible but secondary to the quote. Layout should feel like a designed review card — clean, trustworthy, and scannable. The quote should sound authentic and specific, not generic."
+  },
+  {
+    "id": "feature-callout",
+    "name": "Feature Callout",
+    "description": "Product-centered layout with specific features, ingredients, or benefits called out with visual indicators. Educational format that highlights what makes the product special.",
+    "visual_structure": "Product hero in center or prominent position. Callout lines, badges, or annotation bubbles pointing to specific features. Clean background with supporting icons or benefit indicators.",
+    "copy_structure": "Short feature labels (2-4 words each). 3-6 callout points maximum. Optional headline framing the benefit story. Minimal body copy.",
+    "best_for": ["detail-oriented buyer", "comparison shopper", "ingredient-conscious consumer"],
+    "compatible_angles": ["product-education", "ingredient-spotlight", "quality-proof", "unique-differentiator"],
+    "rules": {
+      "do": ["Make callouts specific and concrete", "Use clear visual connections between callouts and product", "Keep each callout to 2-4 words", "Maintain clean visual hierarchy"],
+      "dont": ["List more than 6 callouts", "Use vague benefit language", "Let callouts overlap or crowd the product", "Make it look like a spec sheet"]
+    },
+    "examples": [
+      "format-examples/feature-callout.webp",
+      "format-examples/feature-callout-2.webp",
+      "format-examples/feature-callout-3.webp",
+      "format-examples/feature-callout-4.webp",
+      "format-examples/feature-callout-05.webp"
+    ],
+    "prompt_guidance": "Create a feature callout ad with the product prominently displayed and 3-6 specific features or ingredients called out with clean annotation lines, badges, or bubbles. Each callout should be 2-4 words. The layout should feel informative but not cluttered — like a premium product breakdown, not a spec sheet."
+  },
+  {
+    "id": "feature-comparison",
+    "name": "Us vs Them / Feature Comparison",
+    "description": "Side-by-side comparison showing the brand's product winning against a competitor or generic alternative. Uses visual contrast, checkmarks, and benefit lists to make the choice obvious.",
+    "visual_structure": "Split-screen or side-by-side panels. Brand product on winning side with positive visual treatment. Competitor/generic on losing side with muted or negative treatment. Check/X icons or benefit lists.",
+    "copy_structure": "Bold comparison headline. Bullet-point benefit lists with check/X icons. Optional price or value callout. Clear winner framing.",
+    "best_for": ["price-conscious shopper", "comparison shopper", "category switcher", "quality-focused buyer"],
+    "compatible_angles": ["cost-to-value", "replace-the-old-way", "premium-vs-generic", "ingredient-transparency"],
+    "rules": {
+      "do": ["Make the brand product clearly the winner", "Use specific, real benefit comparisons", "Keep it scannable with icons and short text", "Use contrasting visual treatments for each side"],
+      "dont": ["Name real competitor brands", "Make unsubstantiated or fake claims", "Clutter with too many comparison points", "Make both sides look equally appealing"]
+    },
+    "examples": [
+      "format-examples/feature-comparison-1.webp",
+      "format-examples/feature-comparison-2.webp",
+      "format-examples/feature-comparison-3.webp",
+      "format-examples/us-v-them-1.jpg",
+      "format-examples/us-v-them1.jpg",
+      "format-examples/us-v-them-3.jpg",
+      "format-examples/us-v-them4.jpg",
+      "format-examples/us-v-them-5.webp",
+      "format-examples/us-vs-them-6.webp",
+      "format-examples/us-vs-them-06.webp",
+      "format-examples/us-vs-them-07.webp"
+    ],
+    "prompt_guidance": "Create a side-by-side comparison ad. The brand's product should be on one side with positive attributes (checkmarks, green indicators, benefits). A generic or unnamed competitor alternative should be on the other side with inferior attributes (X marks, red indicators, drawbacks). Use contrasting visual treatments to make the brand product the obvious winner. Do not name any real competitor brands."
+  },
+  {
+    "id": "transformation-timeline",
+    "name": "Transformation Timeline",
+    "description": "Before/after or multi-step progression showing transformation or results over time. Powerful for products with visible outcomes — skincare, fitness, cleaning, organization.",
+    "visual_structure": "2-4 panel sequential layout (horizontal or vertical). Clear before/after states or progressive stages. Time markers between stages. Consistent framing across panels.",
+    "copy_structure": "Stage labels (Before/After, Day 1/Day 30, etc.). Minimal descriptive text per stage. Optional headline framing the transformation promise. CTA at the end of the timeline.",
+    "best_for": ["results-driven buyer", "skeptical-but-curious shopper", "transformation seeker"],
+    "compatible_angles": ["real-results", "before-after-proof", "progressive-improvement", "visible-transformation"],
+    "rules": {
+      "do": ["Show clear, believable progression", "Use consistent framing across panels", "Include time markers for credibility", "Make the final state aspirational but realistic"],
+      "dont": ["Show unrealistic transformations", "Use inconsistent lighting or angles across panels", "Skip intermediate stages if showing progression", "Make before state too extreme or unflattering"]
+    },
+    "examples": [
+      "format-examples/transformation-timeline-01.webp",
+      "format-examples/transformation-timeline-02.webp"
+    ],
+    "prompt_guidance": "Create a transformation timeline ad showing clear before-and-after or progressive stages. Use 2-4 panels with consistent framing and clear time markers between stages. The progression should feel believable and aspirational. Include the product as the catalyst for the transformation. The final state should be clearly and visibly improved."
+  },
+  {
+    "id": "fake-bad-review",
+    "name": "Fake Bad Review / Reverse Psychology",
+    "description": "Attention-grabbing format that uses a fake negative review, complaint, or 'bad' take that actually reveals a positive product truth. Pattern-interrupt that exploits curiosity.",
+    "visual_structure": "Review card or social media post mockup. Prominent 1-star or negative rating visual. Review text that starts negative but reveals a positive. Product image as context anchor.",
+    "copy_structure": "Fake negative review headline or rating. Body text that subverts the negative setup. Punchline that reveals the product benefit. Optional brand response or clarification.",
+    "best_for": ["scroll-stopping awareness", "humor-responsive audience", "pattern-interrupt seekers"],
+    "compatible_angles": ["reverse-psychology", "humor", "pattern-interrupt", "curiosity-hook"],
+    "rules": {
+      "do": ["Make the negative hook genuinely attention-grabbing", "Ensure the positive reveal is clear and satisfying", "Keep it obviously tongue-in-cheek", "Make the product benefit concrete in the reveal"],
+      "dont": ["Make the fake review genuinely misleading", "Use offensive or insensitive humor", "Leave the punchline ambiguous", "Make it too long before the reveal"]
+    },
+    "examples": [
+      "format-examples/fake-bad-ad-1.webp",
+      "format-examples/fake-bad-ad-2.webp",
+      "format-examples/fake-bad-review-3.webp"
+    ],
+    "prompt_guidance": "Create a reverse-psychology ad that mimics a negative product review, but the complaint actually reveals a positive product benefit (e.g., 'I'm addicted — can't stop using it' or 'Ruined every other product for me'). Use a review card or social post mockup format. The initial negative hook should be attention-grabbing, and the positive reveal should be clear and satisfying."
+  },
+  {
+    "id": "ugly-ad",
+    "name": "Ugly Ad / Lo-Fi",
+    "description": "Intentionally rough, unpolished ad that breaks from the feed's polished aesthetic. MS Paint style, meme energy, raw text. Works because it pattern-interrupts against beautiful ads.",
+    "visual_structure": "Deliberately rough execution. Hand-drawn elements, basic shapes, crude annotations. Bright or clashing colors. Messy text placement that feels spontaneous. Product image may be crudely cut out.",
+    "copy_structure": "Direct, conversational copy. Often reads like a friend texting you. No formal headline structure. May include arrows, circles, or hand-drawn emphasis.",
+    "best_for": ["ad-fatigued audience", "younger demographic", "DTC brands with personality"],
+    "compatible_angles": ["anti-marketing", "raw-honesty", "meme-culture", "pattern-interrupt"],
+    "rules": {
+      "do": ["Make it look genuinely unpolished", "Use direct, casual language", "Include hand-drawn or crude visual elements", "Keep the product message clear despite the rough execution"],
+      "dont": ["Make it unreadable or genuinely ugly to the point of confusion", "Lose the actual product message in the chaos", "Use this for luxury or premium positioning", "Make it look like a design mistake rather than a choice"]
+    },
+    "examples": ["format-examples/ugly-ad-01.webp"],
+    "prompt_guidance": "Create an intentionally rough, lo-fi ad that breaks from polished social media aesthetics. Use crude visual elements — hand-drawn arrows, basic shapes, rough text placement, bright or clashing colors. The product should be clearly shown but the execution should feel spontaneous and unpolished, like someone made it in MS Paint or on their phone. The copy should be direct and conversational."
+  },
+  {
+    "id": "ui-hijack",
+    "name": "UI Hijack / Interface Mockup",
+    "description": "Ad disguised as a familiar UI element — notification, search result, app interface, shopping cart, or system alert. Exploits pattern recognition to stop the scroll.",
+    "visual_structure": "Realistic UI mockup of a familiar interface element. System fonts and standard UI components. Proper spacing, borders, and shadows matching the mimicked platform. Product integrated within the UI context.",
+    "copy_structure": "Copy mimics the UI element's natural language (notification text, search result snippet, cart summary). Product name and benefit embedded in UI-native language.",
+    "best_for": ["digital-native audience", "curiosity-driven scroller", "app-familiar demographic"],
+    "compatible_angles": ["curiosity-hook", "pattern-interrupt", "native-content", "platform-native"],
+    "rules": {
+      "do": ["Make the UI mockup instantly recognizable", "Use accurate platform-native design language", "Integrate the product naturally into the UI context", "Keep it clever but immediately understandable"],
+      "dont": ["Make it genuinely confusing or deceptive", "Use outdated UI patterns", "Break the illusion with marketing copy inside the UI", "Mimic system alerts that could cause panic"]
+    },
+    "examples": ["format-examples/ui-hijack-1.webp"],
+    "prompt_guidance": "Create an ad that mimics a familiar digital interface element — a search result, app notification, shopping cart, or system UI. The mockup should be realistic enough to trigger pattern recognition and stop the scroll. The product should be naturally integrated within the UI context. Use accurate platform design language, system-appropriate fonts, and proper UI component styling."
+  },
+  {
+    "id": "press-screenshot",
+    "name": "Press / Authority Screenshot",
+    "description": "Ad formatted as a screenshot from a credible source — news article, search engine result, medical journal, or authority website. Borrows credibility through format association.",
+    "visual_structure": "Realistic mockup of an authoritative source (news site, search results, publication page). Browser chrome or app frame for authenticity. Product mention highlighted or called out within the content.",
+    "copy_structure": "Headline mimics editorial or search result format. Body text reads like a news snippet or search excerpt. Product benefit framed as fact or finding. Optional highlight/annotation to draw attention.",
+    "best_for": ["authority-responsive buyer", "research-phase shopper", "health-conscious consumer"],
+    "compatible_angles": ["authority-proof", "expert-endorsement", "research-backed", "trending-discovery"],
+    "rules": {
+      "do": ["Make the source mockup look credible", "Frame the product mention as editorial, not promotional", "Use highlights or annotations to guide attention", "Keep the format consistent with the mimicked source"],
+      "dont": ["Attribute fake quotes to real publications", "Make health or medical claims without basis", "Use recognizable publication logos or names", "Break the editorial format with obvious ad copy"]
+    },
+    "examples": ["format-examples/press-screenshot-01.webp", "format-examples/authority-builder-02.webp"],
+    "prompt_guidance": "Create an ad that looks like a screenshot from an authoritative source — a search engine result page, news article excerpt, or expert publication. The product should be mentioned naturally within the content as if it's being covered editorially. Use realistic browser or app chrome. Add a highlight or annotation to draw attention to the key product mention. Do not use real publication names or logos."
+  },
+  {
+    "id": "problem-callout",
+    "name": "Problem Callout",
+    "description": "Leads with the customer's pain point or problem in bold, attention-grabbing fashion. Then positions the product as the clear solution. Hooks through empathy and recognition.",
+    "visual_structure": "Split between problem statement (top/left) and solution reveal (bottom/right). Problem zone uses negative visual cues (red, warning, frustration imagery). Solution zone uses positive treatment (green, relief, product hero). Clear visual transition between zones.",
+    "copy_structure": "Bold problem statement headline (question or empathy hook). 1-2 lines expanding the pain point. Product reveal as the answer. Short benefit proof and CTA.",
+    "best_for": ["pain-aware buyer", "solution seeker", "frustrated-with-alternatives shopper"],
+    "compatible_angles": ["pain-point-hook", "problem-solution", "empathy-first", "frustration-relief"],
+    "rules": {
+      "do": ["Lead with a specific, relatable pain point", "Make the problem feel urgent and real", "Position the product as a clear, direct solution", "Create visual contrast between problem and solution zones"],
+      "dont": ["Use vague or generic problems", "Make the problem zone too depressing or off-putting", "Delay the solution reveal too long", "Use fear-mongering or manipulative tactics"]
+    },
+    "examples": ["format-examples/problem-callout-01.webp"],
+    "prompt_guidance": "Create an ad that leads with a bold, specific customer pain point. The problem should be presented with attention-grabbing visual treatment — then the product is revealed as the clear solution. Use contrasting visual zones: problem area with urgent/negative cues, solution area with positive/relief cues featuring the product. The pain point should feel specific and relatable, not generic."
+  },
+  {
+    "id": "x-reasons-why",
+    "name": "X Reasons Why / Listicle",
+    "description": "Numbered list format presenting multiple reasons, benefits, or proof points. Scannable, content-native format that works because numbered lists signal value and completeness.",
+    "visual_structure": "Numbered list layout with clear visual hierarchy. Each reason gets its own row or section. Product image integrated alongside the list. Clean, editorial-style formatting with consistent spacing.",
+    "copy_structure": "Numbered headline ('5 Reasons Why...' or '3 Things You Need to Know'). Each list item is 1 short sentence. Product anchored visually. Optional CTA at bottom.",
+    "best_for": ["information-seeking buyer", "list-lover scroller", "education-before-purchase audience"],
+    "compatible_angles": ["education", "proof-stacking", "objection-handling", "value-demonstration"],
+    "rules": {
+      "do": ["Use 3-7 reasons (sweet spot is 5)", "Make each reason specific and concrete", "Keep consistent formatting across items", "Lead with the strongest reason"],
+      "dont": ["Use more than 7 items", "Make items too long to scan", "Use vague or repetitive reasons", "Bury the product connection"]
+    },
+    "examples": ["format-examples/x-reasons-why-1.webp", "format-examples/listicle-01.webp", "format-examples/listicle-02.webp", "format-examples/listicle-03.webp", "format-examples/listicle-04.webp"],
+    "prompt_guidance": "Create a listicle-style ad with a numbered list of 3-6 specific reasons or benefits. Use a clear 'X Reasons Why' or 'X Things About' or 'X Benefits' headline. Each item should be a short, scannable line. The product should be visually integrated alongside the list — held in hand, placed beside the list, or anchoring the composition. Layout should feel content-native and editorial, like a social media carousel card or content post."
+  },
+  {
+    "id": "claim-callout",
+    "name": "Claim Callout",
+    "description": "Product shown up close — often held in hand — with benefit claims, ingredients, or feature labels annotated around it using arrows, lines, or callout pointers. Educates and sells simultaneously by anchoring claims directly to the product.",
+    "visual_structure": "Product as central hero, typically held between fingers or placed prominently. Callout labels with arrows or connector lines pointing to specific parts of the product or radiating outward. Clean background (solid color or softly blurred). Headline at top, optional CTA or price anchor at bottom.",
+    "copy_structure": "Short, punchy callout labels (2-4 words each). Bold benefit headline at top. Each callout is a specific claim, ingredient, or feature — not generic. Optional pricing or CTA anchored at the bottom.",
+    "best_for": ["ingredient-conscious buyer", "comparison shopper", "health-and-wellness audience", "skeptical researcher"],
+    "compatible_angles": ["ingredient-transparency", "science-backed", "feature-highlight", "value-justification"],
+    "rules": {
+      "do": ["Keep callout labels short and specific (e.g. 'Vegan', '3x Magnesium')", "Use arrows or lines that clearly connect to the product", "Make the product the undeniable visual hero", "Use 3-6 callouts for balance"],
+      "dont": ["Write paragraph-length callouts", "Let callouts overlap or become unreadable", "Use generic labels like 'Great Quality'", "Obscure the product behind too many annotations"]
+    },
+    "examples": ["format-examples/claim-callout-01.webp", "format-examples/claim-callout-02.webp", "format-examples/claim-callout-03.webp", "format-examples/claim-callout-04.webp", "format-examples/claim-callout-05.webp"],
+    "prompt_guidance": "Create a static ad showing the product prominently (ideally held in hand or presented close-up) with 3-6 short benefit or ingredient callout labels arranged around it, connected by arrows or lines. Each callout should be a specific, concrete claim — not generic. Use a clean background so the product and labels stand out. Add a strong benefit headline at the top and optional CTA at the bottom. The overall feel should be informative and confident, like a product education moment."
+  },
+  {
+    "id": "iphone-notes",
+    "name": "iPhone Notes",
+    "description": "Ad disguised as an Apple Notes app screenshot with a personal-feeling list or recommendation. Stops the scroll because it looks like someone's private note, not an ad. Combines the trust of UGC with the scannability of a listicle.",
+    "visual_structure": "Full iPhone Notes app UI — yellow/white note background, Notes app header with navigation, timestamp. Bullet points or checklist items with emoji or checkmark icons. Product image placed within or below the note content. Optional offer badge overlaid.",
+    "copy_structure": "Note title as the hook (question, testimonial quote, or 'Why I bought...' framing). Checklist or bullet-point items as benefits/reasons. Casual, first-person language. Product integrated naturally. Optional promo callout as a separate visual element.",
+    "best_for": ["authenticity-seeking buyer", "social-media-native audience", "list-lover scroller", "skeptical first-time buyer"],
+    "compatible_angles": ["personal-recommendation", "authentic-discovery", "ingredient-breakdown", "why-I-switched"],
+    "rules": {
+      "do": ["Make it look like a real Apple Notes screenshot", "Use casual, first-person language", "Include realistic Notes UI details (header, timestamp, navigation)", "Keep bullet points short and scannable"],
+      "dont": ["Use formal marketing language inside the note", "Add heavy brand overlays that break the illusion", "Make the note too long — 3-6 items max", "Forget to include the product visually"]
+    },
+    "examples": ["format-examples/iphone-notes-01.webp", "format-examples/iphone-notes-02.webp", "format-examples/iphone-notes-03.webp", "format-examples/iphone-notes-04.webp"],
+    "prompt_guidance": "Create an ad designed to look exactly like an Apple iPhone Notes app screenshot. Include realistic Notes UI elements — the header bar, back button, timestamp, share icon. The note content should use a casual, personal tone with checklist items or bullet points listing benefits or reasons. The product should be shown within or below the note. This should feel like someone's genuine personal note recommending the product, not a polished ad. Light or dark mode both work."
+  },
+  {
+    "id": "big-question",
+    "name": "Big Question",
+    "description": "Leads with a bold, provocative or relatable question as the dominant headline, with the product positioned as the answer below. Hooks attention through curiosity or pain-point recognition before revealing the solution.",
+    "visual_structure": "Massive question headline taking up the top 40-50% of the frame. Product image below as the visual answer. Clean, often moody or lifestyle-tinged background. Minimal supporting text — maybe a short descriptor or CTA beneath the product.",
+    "copy_structure": "One big question as the headline (provocative, relatable, or curiosity-driven). Product name or short descriptor as the answer line. Optional CTA or tagline at the bottom. No body copy — the question does the work.",
+    "best_for": ["pain-point-aware buyer", "curiosity-driven scroller", "problem-solution shopper", "health-and-wellness audience"],
+    "compatible_angles": ["pain-point-agitation", "curiosity-hook", "category-disruption", "personal-challenge"],
+    "rules": {
+      "do": ["Make the question genuinely provocative or deeply relatable", "Keep the question short enough to read in 1 second", "Position the product as the clear visual answer", "Use bold, high-contrast typography for the question"],
+      "dont": ["Use generic questions ('Want better skin?')", "Add long explanations or body copy", "Let the product overpower the question visually", "Make the answer too subtle — the product must be the obvious payoff"]
+    },
+    "examples": ["format-examples/big-question-01.webp", "format-examples/big-question-02.webp", "format-examples/big-question-03.webp", "format-examples/big-question-04.webp"],
+    "prompt_guidance": "Create a static ad that leads with a bold, provocative question as the dominant headline — the kind that makes the viewer stop and think. The question should take up the top half of the frame in large, high-contrast typography. Below the question, position the product as the visual answer, with minimal supporting text (just the brand name or a short descriptor). The background should be clean or lifestyle-tinged. This format works through curiosity and pain-point recognition — the question hooks, the product answers."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Doctor Authority",
+    "description": "This ad format uses a split-screen layout to pair a bold, curiosity-driven headline with an image of a medical professional, leveraging their perceived authority to build instant trust and credibility for the product or claim.",
+    "metadata": {
+      "visual_structure": "The ad is built on a strict 50/50 vertical split. The right panel contains a high-quality photograph of an authority figure, typically a smiling doctor in a white coat with a stethoscope, against a professional but slightly desaturated background. The left panel features a vibrant, colored background (often a gradient with a subtle scientific pattern like neurons) that hosts the main copy and product visuals. A large, multi-line headline dominates the top-left, while clean, cutout product images are placed at the bottom-left. This structure creates a strong visual contrast, separating the authoritative 'who' from the informational 'what'.",
+      "copy_structure": "The copy is almost entirely contained within a large, bold, all-caps sans-serif headline. It employs a 'reveal' or 'insider information' angle, using phrases like 'The Truth About...'. The headline often uses a two-tone color scheme (e.g., white for the setup, bright yellow for the subject) to create emphasis and visual interest. There is typically no other body copy or call-to-action on the image itself, keeping the message singular and powerful. The tone is direct, authoritative, and aims to pique curiosity.",
+      "prompt_guidance": "Generate a square social media ad with a 50/50 vertical split. The right half must be a photorealistic image of a friendly, trustworthy middle-aged doctor in a white lab coat with a stethoscope, smiling with arms crossed. The background should be a slightly blurred medical clinic. The left half must have a dark teal to blue gradient background with a faint, abstract neuron pattern overlay. On this left side, place a large, bold, all-caps, left-aligned headline at the top. The headline text should be in a heavy sans-serif font. The first few words should be white, and the main subject keywords should be a vibrant, high-contrast yellow. All text needs a subtle drop shadow for readability. At the bottom of the left panel, display three high-quality, cutout product images of small electronic devices.",
+      "best_for": [
+        "Health, wellness, and medical-adjacent products like supplements or devices.",
+        "Brands needing to establish credibility and overcome consumer skepticism quickly.",
+        "Educational content funnels that start by addressing a common pain point or question."
+      ],
+      "compatible_angles": [
+        "Expert Endorsement",
+        "Myth Busting / The 'Real' Truth",
+        "Problem/Solution",
+        "Scientific Breakthrough"
+      ],
+      "tags": [
+        "Split Screen",
+        "Authority Figure",
+        "Doctor Ad",
+        "High Contrast",
+        "Health & Wellness"
+      ],
+      "rules": {
+        "do": [
+          "Use a high-quality, professional, and trustworthy-looking stock photo for the authority figure.",
+          "Maintain a strong visual contrast between the two halves of the ad.",
+          "Keep the headline short, bold, and curiosity-driven."
+        ],
+        "dont": [
+          "Do not use a low-quality or unconvincing image for the doctor.",
+          "Do not clutter the ad with additional body copy, logos, or CTAs on the image.",
+          "Do not blend the two sides; the hard vertical dividing line is essential to the format."
+        ]
+      }
+    },
+    "example_images": [
+      "/uploads/concepts/1773094460918-fil2mk-doctor-authority.jpg"
+    ],
+    "cover_image": "/uploads/concepts/1773094460918-fil2mk-doctor-authority.jpg",
+    "source_format_id": null
+  }
+]
